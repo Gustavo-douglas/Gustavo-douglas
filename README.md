@@ -1,3 +1,4 @@
+![Capa — Gustavo Douglas](capa-github.png)
 # Olá, eu sou o Gustavo Douglas 👋
 
 Estudante de **Análise e Desenvolvimento de Sistemas** (2º período, UNINASSAU), de João Pessoa/PB, em transição para a área de tecnologia.
